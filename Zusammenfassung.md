@@ -1,0 +1,2 @@
+Dies war mein Semesterprojekt 2019/2020. Die Aufgabe war einen Prototypen einer App/Website zu entwerfen, die man sich selbst ausgedacht hat. Ich habe die Gelegenheit genutzt, um mir erste Einblicke in PHP, HTML und CSS zu verschaffen und eine kleine Datenbank aufgesetzt um den hochgeladenen Code funktionstüchtig zu machen. 
+Die Website soll Tagebücher von Reisen speichern und anderen die Möglichkeit geben diese zu lesen.
